@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "screenup"
+version = "0.1.0"
+description = "CLI tool to extract lecture slides from local video files"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "ScreenUp" }]
+dependencies = [
+  "opencv-python>=4.9.0",
+  "numpy>=1.25.0",
+  "scikit-image>=0.22.0",
+]
+
+[project.scripts]
+screenup = "screenup.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
